@@ -20,7 +20,7 @@ We also tried training without DDoS examples. All three models went from catchin
 
 ## How to run it
 
-You can open [Assignment_1.ipynb](Assignment_1.ipynb) to see the saved results and graphs. We explain them in [Assignment_1_Report.docx](Assignment_1_Report.docx).
+You can open Assignment_1.ipynb to see the saved results and graphs. We explain them in Assignment_1_Report.
 
 To repeat the experiment from scratch, follow these steps.
 
